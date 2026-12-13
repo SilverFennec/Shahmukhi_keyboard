@@ -2,6 +2,8 @@
 
 Adds the Saraiki letters **ٻ ڳ ڄ ݙ ݨ** to the Pakistani Urdu keyboard layouts on Linux. Each one goes on <kbd>AltGr</kbd> plus the key of the letter it is built from
 
+![Keyboard Layout](./layout.png)
+
 ## Install
 
 Download `pk` run this from the folder that contains `pk`:
